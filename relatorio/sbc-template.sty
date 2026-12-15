@@ -1,0 +1,44 @@
+% Estilo compatível com o modelo oficial de artigos da SBC (Sociedade Brasileira de Computação)
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{sbc-template}[2026/01/01 SBC-compatible article style]
+
+\RequirePackage[a4paper,top=2.5cm,bottom=2.1cm,left=2.5cm,right=2.5cm]{geometry}
+\RequirePackage{times}
+\RequirePackage{titlesec}
+\RequirePackage{indentfirst}
+
+\setlength{\parindent}{0.9cm}
+\setlength{\parskip}{2pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{8pt}{3pt}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+
+\renewenvironment{abstract}{%
+  \begin{center}\textbf{Abstract}\end{center}\vspace{-0.7em}
+  \begin{quote}\itshape\small
+}{%
+  \end{quote}\vspace{-0.4em}
+}
+
+\newenvironment{resumo}{%
+  \begin{center}\textbf{Resumo}\end{center}\vspace{-0.7em}
+  \begin{quote}\itshape\small
+}{%
+  \end{quote}\vspace{-0.4em}
+}
+
+\renewcommand{\maketitle}{%
+  \begin{center}
+    {\Large\bfseries \@title \par}
+    \vspace{0.6em}
+    {\normalsize \@author \par}
+    \vspace{0.3em}
+    {\small \@date \par}
+  \end{center}
+  \vspace{0.4em}
+}

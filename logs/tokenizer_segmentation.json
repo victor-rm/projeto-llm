@@ -1,0 +1,734 @@
+{
+  "tempo_treino_proprio_s": 5.62,
+  "casos": {
+    "acentos": [
+      {
+        "texto": "educação",
+        "bpe_16k_proprio": {
+          "n_tokens": 2,
+          "tokens": [
+            "e",
+            "ducação"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 2,
+          "tokens": [
+            "e",
+            "ducação"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 4,
+          "tokens": [
+            "educ",
+            "a",
+            "ç",
+            "ão"
+          ]
+        }
+      },
+      {
+        "texto": "análise",
+        "bpe_16k_proprio": {
+          "n_tokens": 1,
+          "tokens": [
+            "análise"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 1,
+          "tokens": [
+            "análise"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 4,
+          "tokens": [
+            "an",
+            "á",
+            "l",
+            "ise"
+          ]
+        }
+      },
+      {
+        "texto": "público",
+        "bpe_16k_proprio": {
+          "n_tokens": 2,
+          "tokens": [
+            "públ",
+            "ico"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 2,
+          "tokens": [
+            "públ",
+            "ico"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 5,
+          "tokens": [
+            "p",
+            "ú",
+            "b",
+            "lic",
+            "o"
+          ]
+        }
+      },
+      {
+        "texto": "histórico",
+        "bpe_16k_proprio": {
+          "n_tokens": 2,
+          "tokens": [
+            "hist",
+            "órico"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 2,
+          "tokens": [
+            "hist",
+            "órico"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 4,
+          "tokens": [
+            "hist",
+            "ó",
+            "ric",
+            "o"
+          ]
+        }
+      },
+      {
+        "texto": "saúde",
+        "bpe_16k_proprio": {
+          "n_tokens": 2,
+          "tokens": [
+            "sa",
+            "úde"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 2,
+          "tokens": [
+            "sa",
+            "úde"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 3,
+          "tokens": [
+            "sa",
+            "ú",
+            "de"
+          ]
+        }
+      },
+      {
+        "texto": "estatística",
+        "bpe_16k_proprio": {
+          "n_tokens": 3,
+          "tokens": [
+            "esta",
+            "t",
+            "ística"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 3,
+          "tokens": [
+            "esta",
+            "t",
+            "ística"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 5,
+          "tokens": [
+            "est",
+            "at",
+            "í",
+            "st",
+            "ica"
+          ]
+        }
+      },
+      {
+        "texto": "não",
+        "bpe_16k_proprio": {
+          "n_tokens": 1,
+          "tokens": [
+            "não"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 1,
+          "tokens": [
+            "não"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 2,
+          "tokens": [
+            "n",
+            "ão"
+          ]
+        }
+      },
+      {
+        "texto": "também",
+        "bpe_16k_proprio": {
+          "n_tokens": 2,
+          "tokens": [
+            "ta",
+            "mbém"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 2,
+          "tokens": [
+            "ta",
+            "mbém"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 4,
+          "tokens": [
+            "t",
+            "amb",
+            "é",
+            "m"
+          ]
+        }
+      }
+    ],
+    "cliticos": [
+      {
+        "texto": "dá-lo",
+        "bpe_16k_proprio": {
+          "n_tokens": 4,
+          "tokens": [
+            "d",
+            "á",
+            "-",
+            "lo"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 4,
+          "tokens": [
+            "d",
+            "á",
+            "-",
+            "lo"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 4,
+          "tokens": [
+            "d",
+            "á",
+            "-",
+            "lo"
+          ]
+        }
+      },
+      {
+        "texto": "analisá-lo",
+        "bpe_16k_proprio": {
+          "n_tokens": 5,
+          "tokens": [
+            "an",
+            "alis",
+            "á",
+            "-",
+            "lo"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 5,
+          "tokens": [
+            "an",
+            "alis",
+            "á",
+            "-",
+            "lo"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 5,
+          "tokens": [
+            "an",
+            "alis",
+            "á",
+            "-",
+            "lo"
+          ]
+        }
+      },
+      {
+        "texto": "torná-los",
+        "bpe_16k_proprio": {
+          "n_tokens": 4,
+          "tokens": [
+            "torn",
+            "á",
+            "-",
+            "los"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 4,
+          "tokens": [
+            "torn",
+            "á",
+            "-",
+            "los"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 4,
+          "tokens": [
+            "torn",
+            "á",
+            "-",
+            "los"
+          ]
+        }
+      },
+      {
+        "texto": "fê-lo",
+        "bpe_16k_proprio": {
+          "n_tokens": 4,
+          "tokens": [
+            "f",
+            "ê",
+            "-",
+            "lo"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 4,
+          "tokens": [
+            "f",
+            "ê",
+            "-",
+            "lo"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 4,
+          "tokens": [
+            "f",
+            "ê",
+            "-",
+            "lo"
+          ]
+        }
+      },
+      {
+        "texto": "observa-se",
+        "bpe_16k_proprio": {
+          "n_tokens": 5,
+          "tokens": [
+            "ob",
+            "ser",
+            "va",
+            "-",
+            "se"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 5,
+          "tokens": [
+            "ob",
+            "ser",
+            "va",
+            "-",
+            "se"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 5,
+          "tokens": [
+            "ob",
+            "serv",
+            "a",
+            "-",
+            "se"
+          ]
+        }
+      },
+      {
+        "texto": "propõe-se",
+        "bpe_16k_proprio": {
+          "n_tokens": 4,
+          "tokens": [
+            "pro",
+            "põe",
+            "-",
+            "se"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 4,
+          "tokens": [
+            "pro",
+            "põe",
+            "-",
+            "se"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 6,
+          "tokens": [
+            "prop",
+            "�",
+            "�",
+            "e",
+            "-",
+            "se"
+          ]
+        }
+      }
+    ],
+    "conjugacoes": [
+      {
+        "texto": "desenvolveram",
+        "bpe_16k_proprio": {
+          "n_tokens": 2,
+          "tokens": [
+            "desenvol",
+            "veram"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 2,
+          "tokens": [
+            "desenvol",
+            "veram"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 5,
+          "tokens": [
+            "des",
+            "en",
+            "vol",
+            "ver",
+            "am"
+          ]
+        }
+      },
+      {
+        "texto": "implementamos",
+        "bpe_16k_proprio": {
+          "n_tokens": 4,
+          "tokens": [
+            "imp",
+            "le",
+            "menta",
+            "mos"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 4,
+          "tokens": [
+            "imp",
+            "le",
+            "menta",
+            "mos"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 4,
+          "tokens": [
+            "im",
+            "plement",
+            "am",
+            "os"
+          ]
+        }
+      },
+      {
+        "texto": "caracterizando",
+        "bpe_16k_proprio": {
+          "n_tokens": 4,
+          "tokens": [
+            "c",
+            "aracteri",
+            "z",
+            "ando"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 4,
+          "tokens": [
+            "c",
+            "aracteri",
+            "z",
+            "ando"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 4,
+          "tokens": [
+            "car",
+            "acter",
+            "iz",
+            "ando"
+          ]
+        }
+      },
+      {
+        "texto": "avaliaremos",
+        "bpe_16k_proprio": {
+          "n_tokens": 4,
+          "tokens": [
+            "a",
+            "val",
+            "ia",
+            "remos"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 4,
+          "tokens": [
+            "a",
+            "val",
+            "ia",
+            "remos"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 4,
+          "tokens": [
+            "av",
+            "ali",
+            "are",
+            "mos"
+          ]
+        }
+      },
+      {
+        "texto": "contribuíssem",
+        "bpe_16k_proprio": {
+          "n_tokens": 4,
+          "tokens": [
+            "con",
+            "tribu",
+            "ís",
+            "sem"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 4,
+          "tokens": [
+            "con",
+            "tribu",
+            "ís",
+            "sem"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 5,
+          "tokens": [
+            "cont",
+            "rib",
+            "u",
+            "ís",
+            "sem"
+          ]
+        }
+      },
+      {
+        "texto": "correspondem",
+        "bpe_16k_proprio": {
+          "n_tokens": 3,
+          "tokens": [
+            "cor",
+            "respon",
+            "dem"
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 3,
+          "tokens": [
+            "cor",
+            "respon",
+            "dem"
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 3,
+          "tokens": [
+            "cor",
+            "respond",
+            "em"
+          ]
+        }
+      }
+    ],
+    "frases": [
+      {
+        "texto": "Este trabalho tem como objetivo analisá-lo à luz da literatura científica.",
+        "bpe_16k_proprio": {
+          "n_tokens": 15,
+          "tokens": [
+            "Este",
+            " trabalho",
+            " tem",
+            " como",
+            " objetivo",
+            " analis",
+            "á",
+            "-",
+            "lo",
+            " à",
+            " luz",
+            " da",
+            " literatura",
+            " científica",
+            "."
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 15,
+          "tokens": [
+            "Este",
+            " trabalho",
+            " tem",
+            " como",
+            " objetivo",
+            " analis",
+            "á",
+            "-",
+            "lo",
+            " à",
+            " luz",
+            " da",
+            " literatura",
+            " científica",
+            "."
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 29,
+          "tokens": [
+            "E",
+            "ste",
+            " tr",
+            "abal",
+            "ho",
+            " tem",
+            " com",
+            "o",
+            " obj",
+            "et",
+            "ivo",
+            " anal",
+            "is",
+            "á",
+            "-",
+            "lo",
+            " à",
+            " l",
+            "uz",
+            " da",
+            " liter",
+            "atur",
+            "a",
+            " c",
+            "ient",
+            "í",
+            "f",
+            "ica",
+            "."
+          ]
+        }
+      },
+      {
+        "texto": "Nos últimos anos, a aplicação de métodos computacionais cresceu significativamente.",
+        "bpe_16k_proprio": {
+          "n_tokens": 12,
+          "tokens": [
+            "Nos",
+            " últimos",
+            " anos",
+            ",",
+            " a",
+            " aplicação",
+            " de",
+            " métodos",
+            " computacionais",
+            " cresceu",
+            " significativamente",
+            "."
+          ]
+        },
+        "bpe_16k_referencia": {
+          "n_tokens": 12,
+          "tokens": [
+            "Nos",
+            " últimos",
+            " anos",
+            ",",
+            " a",
+            " aplicação",
+            " de",
+            " métodos",
+            " computacionais",
+            " cresceu",
+            " significativamente",
+            "."
+          ]
+        },
+        "tiktoken_gpt2": {
+          "n_tokens": 34,
+          "tokens": [
+            "N",
+            "os",
+            " �",
+            "�",
+            "lt",
+            "im",
+            "os",
+            " an",
+            "os",
+            ",",
+            " a",
+            " a",
+            "pl",
+            "ica",
+            "ç",
+            "ão",
+            " de",
+            " m",
+            "ét",
+            "od",
+            "os",
+            " comput",
+            "acion",
+            "ais",
+            " c",
+            "res",
+            "ce",
+            "u",
+            " signific",
+            "at",
+            "iv",
+            "ament",
+            "e",
+            "."
+          ]
+        }
+      }
+    ]
+  }
+}

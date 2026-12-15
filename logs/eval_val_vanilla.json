@@ -1,0 +1,16 @@
+{
+  "loss": 4.1907041368738565,
+  "perplexidade": 66.06929641322066,
+  "bpb": 1.2084831817292527,
+  "tokens_avaliados": 1575936,
+  "bytes_avaliados": 7884234,
+  "checkpoint": "codigo/Atividade1_checkpoints/vanilla_final.pt",
+  "sha256": "92968bbe229c78912042cef122767d6ffdd84b38860fe2ef7fea64394658ece2",
+  "texto": "codigo/corpus_ufcg_introducoes_alunos/val.txt",
+  "tokenizer": "tokenizer_proprio/tokenizer.json",
+  "variante": "vanilla",
+  "parametros_totais": 11414016,
+  "parametros_treinaveis": 11414016,
+  "parametros_ativos_por_token": 11414016,
+  "weight_tying_ativo": false
+}

@@ -1,0 +1,16 @@
+{
+  "loss": 4.270751440037063,
+  "perplexidade": 71.57540003757813,
+  "bpb": 1.2315666103025904,
+  "tokens_avaliados": 1575936,
+  "bytes_avaliados": 7884234,
+  "checkpoint": "codigo/Atividade1_checkpoints/weight_tying_final.pt",
+  "sha256": "7851234a0bd4703919486e71acbed62b770278a8fc09dc4af4715a764910914e",
+  "texto": "codigo/corpus_ufcg_introducoes_alunos/val.txt",
+  "tokenizer": "tokenizer_proprio/tokenizer.json",
+  "variante": "weight_tying",
+  "parametros_totais": 7318016,
+  "parametros_treinaveis": 7318016,
+  "parametros_ativos_por_token": 7318016,
+  "weight_tying_ativo": true
+}

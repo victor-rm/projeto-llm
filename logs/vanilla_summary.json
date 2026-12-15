@@ -1,0 +1,60 @@
+{
+  "variant": "vanilla",
+  "gpu": "AMD Radeon RX 7600",
+  "seed": 123,
+  "config": {
+    "vocab_size": 16000,
+    "context_length": 256,
+    "emb_dim": 256,
+    "n_heads": 4,
+    "n_layers": 4,
+    "drop_rate": 0.1,
+    "qkv_bias": false,
+    "norm_type": "layernorm",
+    "weight_tying": false
+  },
+  "hyperparameters": {
+    "batch_size": 32,
+    "epochs": 1,
+    "total_steps": 3351,
+    "tokens_budget": 27451392,
+    "peak_lr": 0.0006,
+    "initial_lr": 1e-05,
+    "min_lr": 6e-05,
+    "warmup_steps": 167,
+    "weight_decay": 0.1,
+    "max_grad_norm": 1.0,
+    "amp_fp16": true
+  },
+  "parameters": {
+    "parametros_totais": 11414016,
+    "parametros_treinaveis": 11414016,
+    "parametros_ativos_por_token": 11414016,
+    "weight_tying_ativo": false
+  },
+  "final_metrics": {
+    "train_loss": 4.1843,
+    "val_loss": 4.1907,
+    "val_ppl": 66.07,
+    "val_bpb": 1.2085,
+    "throughput_tokens_per_sec": 90338.8,
+    "peak_mem_mb": 3000.5,
+    "wall_time_s": 387.45
+  },
+  "checkpoint_final": "codigo/Atividade1_checkpoints/vanilla_final.pt",
+  "checkpoint_sha256": "92968bbe229c78912042cef122767d6ffdd84b38860fe2ef7fea64394658ece2",
+  "samples_fixed_prompts": {
+    "Nos últimos anos,": {
+      "greedy": "Nos últimos anos, o Brasil é um dos maiores produtores de frutas, que são os mais utilizados para o desenvolvimento de frutas, como o principal produtor de frutas, frutas, frutas, frutas, frutas, frutas, frutas, frutas, frutas, frutas, frutas, frutas, frutas, frutas, frutas, frutas, frutas,",
+      "temp0.8_topp0.9": "Nos últimos anos, a Paraíba está concentrada na Região Sul. O Estado do Rio Grande do Peixe, entre os municípios de Campina Grande (UFCG) da Paraíba, Sergipe, Sergipe e Ceará (IBGE, 2017). O Rio Grande do Norte é uma das maiores taxas de evaporação e rios do Cariri Ocidental Paraibano (SEDES"
+    },
+    "Este trabalho tem como objetivo": {
+      "greedy": "Este trabalho tem como objetivo geral analisar a qualidade de vida dos alunos do curso de Pedagogia da UFCG, no qual se refere à formação de professores e alunos do curso de Pedagogia da UFCG.\n\n1.1 Objetivo Geral\n\nAnalisar a importância da formação docente na formação docente e na formação docente, a partir da formação docente",
+      "temp0.8_topp0.9": "Este trabalho tem como objetivo a realização de uma pesquisa bibliográfica e bibliográfica, por meio da avaliação da viabilidade de análise de dados, com o intuito de determinar o valor da energia solar por meio de mecanismos para verificação e adaptação dos parâmetros de qualidade."
+    },
+    "No contexto brasileiro,": {
+      "greedy": "No contexto brasileiro, a partir da década de 1970, a partir da década de 1980, a partir da década de 1980, a partir da década de 1980, a partir da década de 1980, a partir da década de 1980, a partir da década de 1980, foi a partir da década de 1980, a partir da",
+      "temp0.8_topp0.9": "No contexto brasileiro, a Paraíba está concentrada na Região Sul. O Estado do Rio Grande do Peixe, entre os municípios de Campina Grande, Paraíba, Rio Grande do Norte, Sergipe e Ceará (IBGE, 2017). O Rio Grande do Norte é uma das maiores taxas de evaporação e rios do Cariri Ocidental Paraibano, principalmente no estado"
+    }
+  }
+}
