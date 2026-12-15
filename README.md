@@ -6,7 +6,6 @@
 
 Implementação explícita do modelo decoder-only **GPT-2** baseada em *Build a Large Language Model (From Scratch)* (Sebastian Raschka, Caps. 2–5 e Apêndice D), treinada do zero sobre o corpus de introduções acadêmicas da UFCG (20.722 documentos de treino, ~27,45M tokens; 1.152 documentos de validação, ~1,58M tokens) com tokenizador BPE próprio de 16k.
 
-README gerado por uma LLM.
 ---
 
 ## 1. Hashes SHA-256 dos Checkpoints Finais (Congelados para o Teste)
@@ -43,7 +42,7 @@ Fonte: [`logs/tokenizer_comparison.csv`](logs/tokenizer_comparison.csv) e [`logs
 | **`tiktoken` (`gpt2`)** | 50.257 | `val` | 2.785.704 | 2,4291 | 2,830 |
 
 ### 2.2. Comparação Experimental Isolada (Mesma Semente `123`, Mesmo Orçamento de `27.451.392` Tokens)
-Configuração base: `n_layers=4`, `n_heads=4`, `emb_dim=256`, `context_length=256`, `vocab_size=16000`, `drop_rate=0.1`, `qkv_bias=False`, `batch_size=32` (`3.351` passos = 1 época), `peak_lr=6e-4 → min_lr=6e-5` (warmup linear 5% + cosine decay), `AdamW` seletivo (`weight_decay=0.1` só em matrizes 2D+), `clip_grad_norm=1.0`, precisão mista `fp16` + `GradScaler` em GPU **AMD Radeon RX 7600 (8 GB VRAM, ROCm)**. Inicialização padrão do GPT-2 ({N}(0, 0.02)) aplicada uniformemente em todas as variantes.
+Configuração base: `n_layers=4`, `n_heads=4`, `emb_dim=256`, `context_length=256`, `vocab_size=16000`, `drop_rate=0.1`, `qkv_bias=False`, `batch_size=32` (`3.351` passos = 1 época), `peak_lr=6e-4 → min_lr=6e-5` (warmup linear 5% + cosine decay), `AdamW` seletivo (`weight_decay=0.1` só em matrizes 2D+), `clip_grad_norm=1.0`, precisão mista `fp16` + `GradScaler` em GPU **AMD Radeon RX 7600 (8 GB VRAM, ROCm)**. Inicialização padrão do GPT-2 (`N(0, 0.02)`) aplicada uniformemente em todas as variantes.
 
 Fontes: [`logs/vanilla_metrics.csv`](logs/vanilla_metrics.csv), [`logs/rmsnorm_metrics.csv`](logs/rmsnorm_metrics.csv), [`logs/weight_tying_metrics.csv`](logs/weight_tying_metrics.csv) e [`logs/eval_val_*.json`](logs/).
 
@@ -118,8 +117,14 @@ Abra [`codigo/AtividadeGPT2_Victor_Ribeiro.ipynb`](codigo/AtividadeGPT2_Victor_R
 ├── tokenizer_proprio/tokenizer.json   # Tokenizador BPE 16k treinado apenas em train.txt
 ├── logs/                              # Logs CSV e JSON versionados de todos os experimentos
 ├── figures/                           # Gráficos em PNG e PDF usados no relatório
-├── relatorio/                         # Relatório SBC (LaTeX + PDF compilado)
+├── relatorio/                         # Relatório SBC compilado (relatorio_sbc_victor_ribeiro.pdf)
 └── codigo/
     ├── AtividadeGPT2_Victor_Ribeiro.ipynb  # Notebook autocontido (Local ROCm <-> Colab T4)
     └── Atividade1_checkpoints/             # Checkpoints finais (.pt)
 ```
+
+---
+
+## 5. Declaração de Uso de Ferramentas de IA
+
+Este `README.md`, bem como o apoio à formatação do relatório em LaTeX, revisão textual, verificação de consistência entre logs e tabelas e organização do código, contou com assistência de ferramentas baseadas em LLMs. Todos os experimentos foram executados localmente na GPU AMD Radeon RX 7600, com métricas e hashes SHA-256 extraídos diretamente dos logs versionados e dos checkpoints gerados.
